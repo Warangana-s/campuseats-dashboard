@@ -1,16 +1,35 @@
-# React + Vite
+---
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Developer & Individual Contribution
 
-Currently, two official plugins are available:
+**Developer:** Warangana Sathmini  
+**Student Registration Number:** IT24102615  
+**University:** Sri Lanka Institute of Information Technology (SLIIT)  
+**GitHub:** [Warangana-s](https://github.com/Warangana-s)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Individual Project
 
-## React Compiler
+CampusEats Dashboard was independently developed by me. I was responsible for the complete development lifecycle, from project design and implementation to frontend and backend development and integration.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**My Responsibilities:**
+- Project planning and application structure design.
+- Frontend development using React.
+- Dashboard interface development and implementation.
+- Application navigation and routing.
+- Backend development and API integration.
+- Frontend and backend integration.
+- Application testing, debugging and improvements.
 
-## Expanding the ESLint configuration
+### Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+- React Router
+- Backend technologies used in the project
+
+### Project Ownership
+
+This is an individually developed project, with the design, implementation and development work completed independently.
+
+**Repository:** [CampusEats Dashboard](https://github.com/Warangana-s/campuseats-dashboard)
